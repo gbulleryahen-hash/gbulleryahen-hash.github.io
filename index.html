@@ -404,6 +404,7 @@ if (location.hostname === 'copo-cnc.fr') { var gcs = document.createElement('scr
           <button type="button" class="pick" aria-pressed="false" data-p="1"><img src="img/realisations/chef-2-simulation.webp" alt=""><span data-en="Line-engraved portrait">Portrait gravé en lignes</span></button>
           <button type="button" class="pick" aria-pressed="false" data-p="2"><img src="img/realisations/jean-thumb.webp" alt=""><span data-en="“C’est pas moi…” inlay">« C'est pas moi… »</span></button>
           <button type="button" class="pick" aria-pressed="false" data-p="3"><img src="img/realisations/olivier-thumb.webp" alt=""><span data-en="Hearing aid box">Boîte à prothèses auditives</span></button>
+          <button type="button" class="pick" aria-pressed="false" data-p="4"><img src="img/realisations/filetee-thumb.webp" alt=""><span data-en="Threaded box">Boîte filetée</span></button>
         </div>
       </div>
       <div class="real" data-p="0">
@@ -459,7 +460,7 @@ if (location.hostname === 'copo-cnc.fr') { var gcs = document.createElement('scr
             <dl>
             <dt data-en="Size">Dimensions</dt><dd data-en="90 × 110 mm">90 × 110 mm</dd>
             <dt data-en="Woods">Essences</dt><dd data-en="beech (male), garapa (female)">hêtre (mâle), garapa (femelle)</dd>
-            <dt data-en="Tools">Outils</dt><dd data-en="10° V-bit with 0.25 mm tip radius; 3 mm flat end mill">fraise en V à bout rond 10°, R 0,25 mm ; fraise cylindrique 3 mm</dd>
+            <dt data-en="Tools">Outils</dt><dd data-en="10° V-bit with 0.25 mm tip radius; 3 mm flat end mill">fraise en V à bout rond 10°, R 0,25 mm&nbsp;; fraise cylindrique 3 mm</dd>
             <dt data-en="Pocket depth">Profondeur de poche</dt><dd data-en="3 mm">3 mm</dd>
             <dt data-en="Bottom clearance">Jeu au fond</dt><dd data-en="0.2 mm">0,2 mm</dd>
             <dt data-en="Male height below the base">Hauteur du mâle sous le support</dt><dd data-en="4.6 mm">4,6 mm</dd>
@@ -495,7 +496,7 @@ if (location.hostname === 'copo-cnc.fr') { var gcs = document.createElement('scr
             <dl>
             <dt data-en="Size">Dimensions</dt><dd data-en="100 × 86 × 67 mm">100 × 86 × 67 mm</dd>
             <dt data-en="Wood">Essence</dt><dd data-en="olive wood">olivier</dd>
-            <dt data-en="Stock">Bruts</dt><dd data-en="104 × 104 × 60 mm (box); 104 × 125 × 13 mm (lid)">104 × 104 × 60 mm (boîte) ; 104 × 125 × 13 mm (couvercle)</dd>
+            <dt data-en="Stock">Bruts</dt><dd data-en="104 × 104 × 60 mm (box); 104 × 125 × 13 mm (lid)">104 × 104 × 60 mm (boîte)&nbsp;; 104 × 125 × 13 mm (couvercle)</dd>
             <dt data-en="Tool">Outil</dt><dd data-en="a single 6 mm flat end mill, 100 mm long">une seule fraise droite Ø 6 mm, longueur 100 mm</dd>
             <dt data-en="Workholding">Bridage</dt><dd data-en="stock taped to a sacrificial board">bruts collés au scotch sur un sur-martyr</dd>
             <dt data-en="Operations">Usinages</dt><dd data-en="pocket, rebate, then cut-out">poche, feuillure, puis détourage</dd>
@@ -507,6 +508,35 @@ if (location.hostname === 'copo-cnc.fr') { var gcs = document.createElement('scr
           <div class="dls">
             <a class="btn btn-ghost dl" href="projets/boite-protheses-olivier-boite.copo" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-en="Box project">Projet de la boîte</span></a>
             <a class="btn btn-ghost dl" href="projets/boite-protheses-olivier-couvercle.copo" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-en="Lid project">Projet du couvercle</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="real" hidden data-p="4">
+        <div class="stage">
+          <img class="on" src="img/realisations/filetee-1-ouverte.webp" data-src-en="img/realisations/filetee-1-ouverte.webp" width="1400" height="1145" loading="lazy" alt="La boîte filetée ouverte : le filetage de la boîte et celui du couvercle" data-en-alt="The open threaded box: the box thread and the lid thread">
+          <img src="img/realisations/filetee-2-fermee.webp" data-src-en="img/realisations/filetee-2-fermee.webp" width="1400" height="1181" loading="lazy" alt="La boîte filetée fermée, couvercle vissé" data-en-alt="The closed threaded box, lid screwed on">
+        </div>
+        <div class="proj">
+          <h3 data-en="Threaded box">Boîte filetée</h3>
+          <p class="what" data-en="Box with a screw-on lid, thread-milled · olive wood · made by Jean Vivier">Boîte à couvercle vissé, filetage à la fraise · olivier · réalisée par Jean Vivier</p>
+          <ol class="steps">
+            <li><button type="button" aria-pressed="true" data-i="0"><img src="img/realisations/filetee-1-ouverte.webp" alt=""><span><b data-en="Open">Ouverte</b><small data-en="The box&#x27;s M60 threaded spigot and the lid&#x27;s internal thread.">Le tenon fileté M60 de la boîte et le taraudage du couvercle.</small></span></button></li>
+            <li><button type="button" aria-pressed="false" data-i="1"><img src="img/realisations/filetee-2-fermee.webp" alt=""><span><b data-en="Closed">Fermée</b><small data-en="The lid screwed down against the body of the box.">Le couvercle vissé jusqu'au contact avec le corps de la boîte.</small></span></button></li>
+          </ol>
+          <details class="spec">
+            <summary data-en="Technical details">Fiche technique</summary>
+            <dl>
+            <dt data-en="Wood">Essence</dt><dd data-en="olive wood from Occitanie">olivier d'Occitanie</dd>
+            <dt data-en="Thread">Filetage</dt><dd data-en="M60, 3 successive passes offset by 120°">M60, 3 opérations successives décalées de 120°</dd>
+            <dt data-en="Bits">Fraises</dt><dd data-en="20 mm and 6 mm flat end mills; 20 mm thread mill, 6 teeth at 60°, 5 mm thick; 6 mm 90° V-bit">fraises droites 20 mm et 6 mm&nbsp;; fraise à fileter Ø 20 mm, 6 dents à 60°, épaisseur 5&nbsp;; fraise en V 90° Ø 6 mm</dd>
+            <dt data-en="Box">Boîte</dt><dd data-en="stock cleared 12 mm deep around the M60 spigot (20 mm bit); 12 mm of thread; centre pocket (not cut for this test); chamfer at the thread entry">dégagement du brut sur 12 mm autour du tenon M60 (fraise de 20 mm)&nbsp;; filetage sur 12 mm&nbsp;; poche centrale (non usinée pour cet essai)&nbsp;; chanfrein sur l'entrée du filetage</dd>
+            <dt data-en="Lid">Couvercle</dt><dd data-en="centre pocket = 57 mm bore (60 − 1 pitch), 22 mm deep; 18 mm of thread; 6 mm chamfer at the thread entry, forming a step so the lid screws down against the box; cut-out with the 6 mm bit">poche centrale = perçage Ø 57 (60 − 1 pas) sur 22 mm&nbsp;; filetage sur 18 mm&nbsp;; chanfrein de 6 mm sur l'entrée du filetage, qui crée une marche pour visser jusqu'au contact avec la boîte&nbsp;; détourage à la fraise de 6 mm</dd>
+            </dl>
+            <p data-en="To keep the operations easy to follow: one file for the box, another for the lid. Note: during the lid cut-out the bit plunged 16 mm at once, although the G-code listed 3 mm passes — something Mach3 didn’t handle, still to be investigated.">Pour mieux s'y retrouver dans les opérations : un fichier pour la boîte, un autre pour le couvercle. À noter : au détourage du couvercle, la fraise a plongé de 16 mm d'un coup alors que le G-code listait bien des passes de 3 mm&nbsp;; un point à éclaircir avec Mach3.</p>
+          </details>
+          <div class="dls">
+            <a class="btn btn-ghost dl" href="projets/boite-filetee-jean-vivier-boite.copo" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-en="Box project">Projet de la boîte</span></a>
+            <a class="btn btn-ghost dl" href="projets/boite-filetee-jean-vivier-couvercle.copo" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-en="Lid project">Projet du couvercle</span></a>
           </div>
         </div>
       </div>
@@ -637,7 +667,7 @@ if (location.hostname === 'copo-cnc.fr') { var gcs = document.createElement('scr
       <ul>
         <li><b><a href="https://www.youtube.com/@WoodfrogEvolution">Woodfrog Evolution</a></b><span data-en="for the COPO tutorial videos">pour les vidéos de tutoriel sur COPO</span></li>
         <li><b>Pixel Lab</b><span data-en="for their monthly support on Ko-fi">pour son soutien mensuel sur Ko-fi</span></li>
-        <li><b>Jean Vivier</b><span data-en="for sharing his projects: the “C’est pas moi…” inlay and the hearing aid box">pour le partage de ses réalisations : l'incrustation « C'est pas moi… » et la boîte à prothèses auditives</span></li>
+        <li><b>Jean Vivier</b><span data-en="for sharing his projects: the inlay and the two boxes">pour le partage de ses réalisations : l'incrustation et les deux boîtes</span></li>
       </ul>
     </div>
   </section>
