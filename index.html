@@ -183,6 +183,7 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 .spec dd{margin:0;color:#dcdcdc}
 .spec p{color:#cfcfcf}
 .proj .dl{margin-top:18px;padding:9px 14px;font-size:15px}
+.dls{display:flex;flex-wrap:wrap;gap:0 10px}
 .thanks{padding:64px 0}
 .thanks h2{font-size:clamp(26px,3.2vw,34px)}
 .thanks ul{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:16px 56px}
@@ -402,6 +403,7 @@ if (location.hostname === 'copo-cnc.fr') { var gcs = document.createElement('scr
           <button type="button" class="pick" aria-pressed="true" data-p="0"><img src="img/realisations/klimt-3-piece.webp" alt=""><span data-en="“Klimt” sign">Plaque « Klimt »</span></button>
           <button type="button" class="pick" aria-pressed="false" data-p="1"><img src="img/realisations/chef-2-simulation.webp" alt=""><span data-en="Line-engraved portrait">Portrait gravé en lignes</span></button>
           <button type="button" class="pick" aria-pressed="false" data-p="2"><img src="img/realisations/jean-thumb.webp" alt=""><span data-en="“C’est pas moi…” inlay">« C'est pas moi… »</span></button>
+          <button type="button" class="pick" aria-pressed="false" data-p="3"><img src="img/realisations/olivier-thumb.webp" alt=""><span data-en="Hearing aid box">Boîte à prothèses auditives</span></button>
         </div>
       </div>
       <div class="real" data-p="0">
@@ -466,6 +468,45 @@ if (location.hostname === 'copo-cnc.fr') { var gcs = document.createElement('scr
             <p data-en="The male goes 2.80 mm deep, leaves 0.20 mm at the bottom and stands 1.80 mm proud before planing.">Le mâle s'enfonce de 2,80 mm, laisse 0,20 mm de jeu au fond et dépasse de 1,80 mm avant rabotage.</p>
           </details>
           <a class="btn btn-ghost dl" href="projets/cest-pas-moi-jean.copo" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-en="Download the COPO project">Télécharger le projet COPO</span></a>
+        </div>
+      </div>
+      <div class="real" hidden data-p="3">
+        <div class="stage">
+          <img class="on" src="img/realisations/olivier-1-boite.webp" data-src-en="img/realisations/olivier-1-boite.webp" width="1024" height="522" loading="lazy" alt="La boîte en bois ouverte, à côté de son couvercle" data-en-alt="The open wooden box next to its lid">
+          <img src="img/realisations/olivier-2-copo-boite.webp" data-src-en="img/realisations/olivier-2-copo-boite.webp" width="1400" height="753" loading="lazy" alt="Le projet de la boîte dans COPO, avec ses trois parcours" data-en-alt="The box project in COPO with its three toolpaths">
+          <img src="img/realisations/olivier-3-copo-couvercle.webp" data-src-en="img/realisations/olivier-3-copo-couvercle.webp" width="1400" height="753" loading="lazy" alt="Le projet du couvercle dans COPO" data-en-alt="The lid project in COPO">
+          <img src="img/realisations/olivier-4-usinage.webp" data-src-en="img/realisations/olivier-4-usinage.webp" width="1024" height="578" loading="lazy" alt="La boîte en cours d&#x27;usinage sur la table de la fraiseuse" data-en-alt="The box being machined on the router bed">
+          <img src="img/realisations/olivier-5-pieces.webp" data-src-en="img/realisations/olivier-5-pieces.webp" width="1024" height="578" loading="lazy" alt="La boîte et le couvercle dégagés de leurs bruts" data-en-alt="Box and lid released from their stock">
+          <img src="img/realisations/olivier-6-fermee.webp" data-src-en="img/realisations/olivier-6-fermee.webp" width="834" height="768" loading="lazy" alt="La boîte fermée, polie et lustrée" data-en-alt="The closed box, polished and buffed">
+        </div>
+        <div class="proj">
+          <h3 data-en="Hearing aid box">Boîte à prothèses auditives</h3>
+          <p class="what" data-en="Box and fitted lid · a single 6 mm bit · made by Olivier">Boîte et couvercle ajustés · une seule fraise de 6 mm · réalisée par Olivier</p>
+          <ol class="steps">
+            <li><button type="button" aria-pressed="true" data-i="0"><img src="img/realisations/olivier-1-boite.webp" alt=""><span><b data-en="The box">La boîte</b><small data-en="The open box and its lid.">La boîte ouverte et son couvercle.</small></span></button></li>
+            <li><button type="button" aria-pressed="false" data-i="1"><img src="img/realisations/olivier-2-copo-boite.webp" alt=""><span><b data-en="The box in COPO">La boîte dans COPO</b><small data-en="One project for the box: pocket, rebate and cut-out.">Un projet pour la boîte : poche, feuillure et détourage.</small></span></button></li>
+            <li><button type="button" aria-pressed="false" data-i="2"><img src="img/realisations/olivier-3-copo-couvercle.webp" alt=""><span><b data-en="The lid in COPO">Le couvercle dans COPO</b><small data-en="A second project, for the lid.">Un second projet, pour le couvercle.</small></span></button></li>
+            <li><button type="button" aria-pressed="false" data-i="3"><img src="img/realisations/olivier-4-usinage.webp" alt=""><span><b data-en="Machining">L'usinage</b><small data-en="A single 6 mm bit, stock taped to a sacrificial board.">Une seule fraise de 6 mm, brut collé au scotch sur un sur-martyr.</small></span></button></li>
+            <li><button type="button" aria-pressed="false" data-i="4"><img src="img/realisations/olivier-5-pieces.webp" alt=""><span><b data-en="Parts released">Les pièces dégagées</b><small data-en="Lid released, test-fitted on the box still clamped.">Couvercle dégagé, essai sur la boîte encore bridée.</small></span></button></li>
+            <li><button type="button" aria-pressed="false" data-i="5"><img src="img/realisations/olivier-6-fermee.webp" alt=""><span><b data-en="The finished part">La pièce finie</b><small data-en="Polished and buffed on the wood lathe.">Polie et lustrée au tour à bois.</small></span></button></li>
+          </ol>
+          <details class="spec">
+            <summary data-en="Technical details">Fiche technique</summary>
+            <dl>
+            <dt data-en="Size">Dimensions</dt><dd data-en="100 × 86 × 67 mm">100 × 86 × 67 mm</dd>
+            <dt data-en="Stock">Bruts</dt><dd data-en="104 × 104 × 60 mm (box); 104 × 125 × 13 mm (lid)">104 × 104 × 60 mm (boîte) ; 104 × 125 × 13 mm (couvercle)</dd>
+            <dt data-en="Tool">Outil</dt><dd data-en="a single 6 mm flat end mill, 100 mm long">une seule fraise droite Ø 6 mm, longueur 100 mm</dd>
+            <dt data-en="Workholding">Bridage</dt><dd data-en="stock taped to a sacrificial board">bruts collés au scotch sur un sur-martyr</dd>
+            <dt data-en="Operations">Usinages</dt><dd data-en="pocket, rebate, then cut-out">poche, feuillure, puis détourage</dd>
+            <dt data-en="Fit">Ajustement</dt><dd data-en="−0.2 mm allowance on the box rebate (Profile toolpath)">surcote négative de 0,2 mm sur la feuillure de la boîte (parcours Profil)</dd>
+            <dt data-en="Finish">Finition</dt><dd data-en="polished and buffed on the wood lathe">polissage et lustrage au tour à bois</dd>
+            </dl>
+            <p data-en="One stock for the box, another for the lid, and a COPO project for each. Once the lid was released, it was tried on the box still clamped: a 0.2 mm offset on the box rebate was enough to fit it.">Un brut pour la boîte, un autre pour le couvercle, et un projet COPO pour chacun. Une fois le couvercle dégagé, essai sur la boîte encore bridée : un décalage de 0,2 mm sur la feuillure de la boîte a suffi pour l'ajuster.</p>
+          </details>
+          <div class="dls">
+            <a class="btn btn-ghost dl" href="projets/boite-protheses-olivier-boite.copo" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-en="Box project">Projet de la boîte</span></a>
+            <a class="btn btn-ghost dl" href="projets/boite-protheses-olivier-couvercle.copo" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-en="Lid project">Projet du couvercle</span></a>
+          </div>
         </div>
       </div>
       <div class="yours">
@@ -595,6 +636,7 @@ if (location.hostname === 'copo-cnc.fr') { var gcs = document.createElement('scr
       <ul>
         <li><b><a href="https://www.youtube.com/@WoodfrogEvolution">Woodfrog Evolution</a></b><span data-en="for the COPO tutorial videos">pour les vidéos de tutoriel sur COPO</span></li>
         <li><b>Pixel Lab</b><span data-en="for their monthly support on Ko-fi">pour son soutien mensuel sur Ko-fi</span></li>
+        <li><b>Olivier</b><span data-en="for sharing his hearing aid box">pour le partage de sa boîte à prothèses auditives</span></li>
         <li><b>Jean</b><span data-en="for sharing his “C’est pas moi…” inlay project">pour le partage de son incrustation « C'est pas moi… »</span></li>
       </ul>
     </div>
